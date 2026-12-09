@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gallery - My Portfolio</title>
+<style>
+* {
+  box-sizing: border-box;
+  font-family: "Times New Roman", Times, serif;
+}
+
+body {
+  margin: 0;
+  background-color: rgb(3, 121, 119);
+  background-image: linear-gradient(rgba(1, 75, 73, 0.55), rgba(1, 75, 73, 0.55)), url("images/background.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  color: white;
+}
+
+nav {
+  background-color: #09607a;
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+nav ul li {
+  flex: 1;
+  text-align: center;
+}
+
+nav ul li a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 15px 12px;
+  font-size: 16px;
+  font-weight: bold;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+nav ul li a:hover {
+  background-color: #9ee3e3;
+  color: #003d3b;
+}
+
+nav ul li a.active {
+  background-color: rgb(3, 121, 119);
+  color: white;
+}
+
+.gallery-header {
+  text-align: center;
+  padding: 40px 20px 20px;
+}
+
+.gallery-header h1 {
+  font-size: 38px;
+  margin: 0 0 8px;
+  letter-spacing: 2px;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.4);
+}
+
+.gallery-header p {
+  margin: 0;
+  font-size: 18px;
+  color: #e0f5f1;
+}
+
+.pinterest-grid {
+  column-count: 4;
+  column-gap: 18px;
+  max-width: 1200px;
+  margin: 25px auto 40px;
+  padding: 0 20px;
+}
+
+.pin-item {
+  break-inside: avoid;
+  margin-bottom: 18px;
+  border-radius: 16px;
+  overflow: hidden;
+  background-color: #02584a;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pin-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.45);
+}
+
+.pin-item img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform 0.4s ease;
+}
+
+.pin-item:hover img {
+  transform: scale(1.03);
+}
+
+.start-container {
+  text-align: center;
+  margin: 20px 0 60px;
+}
+
+.start-btn {
+  display: inline-block;
+  background-color: #09607a;
+  color: white;
+  padding: 14px 36px;
+  font-size: 20px;
+  font-weight: bold;
+  text-decoration: none;
+  border: 2px solid #2fb29c;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+  transition: 0.3s;
+}
+
+.start-btn:hover {
+  background-color: #9ee3e3;
+  color: #003d3b;
+  transform: scale(1.05);
+}
+
+@media screen and (max-width: 1000px) {
+  .pinterest-grid {
+    column-count: 3;
+  }
+}
+
+@media screen and (max-width: 700px) {
+  .pinterest-grid {
+    column-count: 2;
+    column-gap: 12px;
+  }
+  .pin-item {
+    margin-bottom: 12px;
+  }
+  nav ul li {
+    flex: 50%;
+  }
+}
+</style>
+</head>
+<body id="top">
+
+<!-- Top Navigation -->
+<nav>
+  <ul>
+    <li><a href="biodata.html">Biodata</a></li>
+    <li><a href="experience.html">Experience</a></li>
+    <li><a href="education.html">Education</a></li>
+    <li><a href="family.html">Family</a></li>
+    <li><a href="gallery.html" class="active">Gallery</a></li>
+  </ul>
+</nav>
+
+<div class="gallery-header">
+  <h1>MY GALLERY</h1>
+  <p>A collection of my favorite moments and memories</p>
+</div>
+
+<div class="pinterest-grid">
+  <div class="pin-item">
+    <img src="images/Kucing.jpg" alt="Gallery Photo 1">
+  </div>
+  <div class="pin-item">
+    <img src="images/gambar 1.jpg" alt="Gallery Photo 2">
+  </div>
+  <div class="pin-item">
+    <img src="images/sunset.jpg" alt="Gallery Photo 3">
+  </div>
+  <div class="pin-item">
+    <img src="images/sunshine.jpg" alt="Gallery Photo 4">
+  </div>
+  <div class="pin-item">
+    <img src="images/photo_6102774552388637752_x (1).jpg" alt="Gallery Photo 5">
+  </div>
+  <div class="pin-item">
+    <img src="images/photo_6102774552388637758_y (1).jpg" alt="Gallery Photo 6">
+  </div>
+  <div class="pin-item">
+    <img src="images/photo_6102774552388637755_y (1).jpg" alt="Gallery Photo 7">
+  </div>
+  <div class="pin-item">
+    <img src="images/photo_6102774552388637751_y (1).jpg" alt="Gallery Photo 8">
+  </div>
+  <div class="pin-item">
+    <img src="images/photo_6102774552388637750_x (1).jpg" alt="Gallery Photo 9">
+  </div>
+  <div class="pin-item">
+    <img src="images/photo_6073182494007171086_x.jpg" alt="Gallery Photo 10">
+  </div>
+  <div class="pin-item">
+    <img src="images/photo_6073182494007171090_w.jpg" alt="Gallery Photo 11">
+  </div>
+  <div class="pin-item">
+    <img src="images/photo_6073182494007171087_w.jpg" alt="Gallery Photo 12">
+  </div>
+  <div class="pin-item">
+    <img src="images/sulam.jpg" alt="Gallery Photo 13">
+  </div>
+  <div class="pin-item">
+    <img src="images/sunset2.jpg" alt="Gallery Photo 14">
+  </div>
+  <div class="pin-item">
+    <img src="images/burung.jpg" alt="Gallery Photo 15">
+  </div>
+  <div class="pin-item">
+    <img src="images/bungaa.jpg" alt="Gallery Photo 16">
+  </div>
+  <div class="pin-item">
+    <img src="images/glamping.jpg" alt="Gallery Photo 17">
+  </div>
+  <div class="pin-item">
+    <img src="images/ims sungai.jpg" alt="Gallery Photo 18">
+  </div>
+  <div class="pin-item">
+    <img src="images/badminton.jpg" alt="Gallery Photo 19">
+  </div>
+  <div class="pin-item">
+    <img src="images/mlbb.jpg" alt="Gallery Photo 20">
+  </div>
+  <div class="pin-item">
+    <img src="images/ent.jpg" alt="Gallery Photo 21">
+  </div>
+  <div class="pin-item">
+    <img src="images/gallery2.jpg" alt="Gallery Photo 22">
+  </div>
+  <div class="pin-item">
+    <img src="images/galley.jpg" alt="Gallery Photo 23">
+  </div>
+</div>
+
+<div class="start-container">
+  <a href="#top" class="start-btn">&uarr; Back to Top</a>
+</div>
+
+</body>
+</html>

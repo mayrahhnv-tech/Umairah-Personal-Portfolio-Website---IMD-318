@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biodata - My Portfolio</title>
+<style>
+* {
+  box-sizing: border-box;
+  font-family: "Times New Roman", Times, serif;
+}
+
+body {
+  margin: 0;
+  color: white;
+  background-color: #037966;
+  background-image: linear-gradient(rgba(1, 75, 73, 0.55), rgba(1, 75, 73, 0.55)), url("images/background.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+nav {
+  background: #09607a;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+nav li { flex: 1; text-align: center; }
+
+nav a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 15px 12px;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover { background: #9ee3e3; color: #003d3b; }
+nav a.active { background: #037977; }
+
+.content {
+  padding: 40px 20px 60px;
+  font-size: 28px;
+  text-align: center;
+}
+
+.content > p { text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.75); }
+
+.container {
+  position: relative;
+  width: 85%;
+  max-width: 320px;
+  margin: 30px auto;
+  border-radius: 15px;
+  overflow: hidden;
+  border: 3px solid #2fb29c;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+}
+
+.image { display: block; width: 100%; height: 400px; object-fit: cover; }
+
+.overlay {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.65);
+  font-size: 20px;
+  opacity: 0;
+  transition: 0.5s;
+}
+
+.container:hover .overlay { opacity: 1; }
+
+.main-sections {
+  max-width: 900px;
+  margin: 40px auto 30px;
+  text-align: left;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.card {
+  background: rgba(159, 238, 230, 0.96);
+  color: #333;
+  padding: 28px 32px;
+  border-radius: 14px;
+  margin-bottom: 28px;
+  border-top: 5px solid #2fb29c;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
+}
+
+.section-title-dark { color: #02584a; font-size: 23px; margin: 0 0 14px; }
+
+.section-title-purple {
+  color: #5b2c83;
+  font-size: 25px;
+  margin: 0 0 16px;
+  border-bottom: 2px solid #e6f7f4;
+  padding-bottom: 8px;
+}
+
+audio { width: 100%; max-width: 420px; margin-top: 5px; }
+
+.youtube-wrapper {
+  max-width: 640px;
+  margin: 15px auto 0;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 3px solid #2fb29c;
+  background: #000;
+}
+
+.youtube-wrapper video { display: block; width: 100%; }
+
+.bio-table { width: 100%; border-collapse: collapse; }
+.bio-table td { padding: 9px 6px; border-bottom: 1px solid #d4f3ee; vertical-align: top; }
+.bio-table tr:last-child td { border-bottom: none; }
+.bio-label { font-weight: bold; color: #02584a; width: 185px; }
+
+.two-columns { display: flex; gap: 25px; margin-bottom: 28px; }
+.col-box { flex: 1; margin-bottom: 0; }
+
+.custom-hobbies { list-style: none; padding-left: 5px; margin: 0; }
+.custom-hobbies li::before { content: "🌿 "; }
+.custom-top3 { padding-left: 20px; margin: 0; }
+.custom-hobbies li, .custom-top3 li { margin-bottom: 10px; }
+
+.start-container { text-align: center; margin-top: 35px; }
+
+.start-btn {
+  display: inline-block;
+  background: #09607a;
+  color: white;
+  padding: 16px 42px;
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+  border: 2px solid #2fb29c;
+  border-radius: 10px;
+  margin: 6px;
+  transition: 0.3s;
+}
+
+.start-btn:hover { background: #9ee3e3; color: #003d3b; transform: scale(1.05); }
+
+@media (max-width: 768px) {
+  .two-columns { flex-direction: column; }
+  .bio-label { width: 140px; }
+}
+
+@media (max-width: 600px) { nav li { flex: 50%; } }
+</style>
+</head>
+<body id="top">
+
+<nav>
+  <ul>
+    <li><a href="biodata.html" class="active">Biodata</a></li>
+    <li><a href="experience.html">Experience</a></li>
+    <li><a href="education.html">Education</a></li>
+    <li><a href="family.html">Family</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+  </ul>
+</nav>
+
+<div class="content">
+  <p><b>Welcome to my personal portfolio!</b></p>
+
+  <div class="container">
+    <img src="IMAGES/WhatsApp Image 2026-11-26 at 7.50.49 PM.jpeg" alt="My Profile Photo" class="image">
+    <div class="overlay">Hi, I'm Nor Umairah!</div>
+  </div>
+  <p>Scroll down to learn more about me!</p>
+
+  <main class="main-sections">
+    <section class="card">
+      <h2 class="section-title-purple">Personal Details</h2>
+      <table class="bio-table">
+        <tr><td class="bio-label">Full Name</td><td>: Nor Umairah Solehah Binti Ahmad Noruddin</td></tr>
+        <tr><td class="bio-label">Nationality</td><td>: Malaysian</td></tr>
+        <tr><td class="bio-label">Hobbies</td><td>: Reading and writing</td></tr>
+        <tr><td class="bio-label">Personality Traits</td><td>: Adventurous and compassionate</td></tr>
+        <tr><td class="bio-label">Fun facts about me</td><td>: I love capturing memories</td></tr>
+        <tr><td class="bio-label">Program &amp; University</td><td>: Diploma in <u>Information Management</u> (5<sup>th</sup> Semester), <abbr title="Universiti Teknologi MARA">UiTM</abbr></td></tr>
+      </table>
+    </section>
+
+    <section class="card" style="text-align: center;">
+      <h3 class="section-title-dark">My ultimate all-time fav song</h3>
+      <p>I love to listen to this song because it reminds me that every difficult phase, there is always a chance to find peace and healing</p>
+      <p><i>Di Akhir Perang</i> by Nadin Amizah</p>
+      <audio controls>
+        <source src="Media/Di Akhir Perang - Nadin Amizah _ Lirik Lagu [czpj39Yb5Qs].mp3" type="audio/mpeg">
+      </audio>
+    </section>
+
+    <section class="card" style="text-align: center;">
+      <h3 class="section-title-dark">My all time favourite youtuber - Nuha Nazri</h3>
+      <p>I love watching their videos because of her editing style and how comforting her content is</p>
+      <div class="youtube-wrapper">
+        <video controls>
+          <source src="Media/turtle therapy @ taraas yiutube.mp4" type="video/mp4">
+        </video>
+      </div>
+    </section>
+
+    <div class="two-columns">
+      <section class="card col-box">
+        <h3 class="section-title-dark">Here are my 3 favourite quotes</h3>
+        <ul class="custom-hobbies">
+          <li>Bloom at your own pace - it means you don't have to rush</li>
+          <li>Collect moments, not things - Life is about experiences, adventures &amp; memories</li>
+          <li>Every new day is a fresh start - embrace the possibilities</li>
+        </ul>
+      </section>
+
+      <section class="card col-box">
+        <h3 class="section-title-dark">Activities I like to do</h3>
+        <ol class="custom-top3">
+          <li><b>Hiking</b></li>
+          <li><b>Watching YouTube</b></li>
+          <li><b>Playing sports such as badminton</b></li>
+        </ol>
+      </section>
+    </div>
+  </main>
+
+</body>
+</html>
